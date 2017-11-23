@@ -25,7 +25,7 @@ Aus meiner Sicht gibt es dabei zwei Ziele bzw. Aufgabenbereiche:
     * Objekte ("Abwassertechnische Anlage" etc.) bilden
   * [ ] ggf. QGIS Projektdatei und Layerstile erstellen
 
-## 2. Migration ins QGEP Schema
+### 2. Migration ins QGEP Schema
 * Schema-zu-Schema Transfer mit SQL
 * ...
 
