@@ -18,7 +18,7 @@ Aus meiner Sicht gibt es dabei zwei Ziele bzw. Aufgabenbereiche:
 * Verwendung des **[OGR Treibers GMLAS](http://www.gdal.org/drv_gmlas.html)** (GDAL >= 2.2) 
 * bzw. der [GML Application Schema toolbox](https://github.com/BRGM/gml_application_schema_toolbox)
   * [x] [ISYBAU Schema referenzieren](https://github.com/tschuettenberg/isybau2qgep/wiki/ISYBAU-Schema-referenzieren)
-  * [ ] [einlesen:](/ogrinfo_GMLAS.md) `ogrinfo`
+  * [ ] [einlesen:](https://github.com/tschuettenberg/isybau2qgep/wiki/ISYBAU-XML-einlesen) `ogrinfo`
   * [ ] importieren: `ogr2ogr`
   * [ ] mittels SQL
     * Geometrien erzeugen und 
