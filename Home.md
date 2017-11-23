@@ -5,12 +5,12 @@ Im Verlauf des [QGIS Anwendertreffens 2017](https://qgis.de/doku.php?id=site:anw
 * [QGIS als Abwasser-Informationssystem](https://qgis.de/doku.php?id=site:abwasser:stammtisch2017#qgis_als_abwasser-informationssystem)
 * [Abwasser-Datenformate und Schnittstellen](https://qgis.de/doku.php?id=site:abwasser:stammtisch2017#abwasser-datenformate_und_schnittstellen)
 
-D.h. wie kann QGIS spezielle Fachsoftware (Fachschalen) ersetzen, bzw. welche Funktionen bietet QGIS für die Abwasserdatenverwaltung und wie kann es dadurch in bestehenden Umgebungen eingesetzt werden?
-
+D.h. wie kann QGIS spezielle Fachsoftware (Fachschalen) ersetzen, bzw. welche Funktionen bietet QGIS für die Abwasserdatenverwaltung und wie kann es dadurch in bestehenden Umgebungen eingesetzt werden?  
 Und wie kann man in QGIS mit den in der Abwasserwelt weit verbreiteten speziellen Datenformaten und Schnittstellen, wie z.B. ISYBAU-xml oder DWA M-150, umgehen?
 
 ## isybau2qgep
-Im Nachgang zu dieser Diskussion habe ich diese Anleitung für die Verwendung der [ISYBAU Austauschformate Abwasser (XML)](http://www.arbeitshilfen-abwasser.de/html/A7ISYBAU_ATF_XML.html) in [QGIS](https://qgis.org) sowie in Verbindung mit der QGIS-basierten Abwasserfachschale [QGEP](https://github.com/QGEP/QGEP) erstellt.
+Im Nachgang zu dieser Diskussion habe ich diese Anleitung für die Verwendung der [ISYBAU Austauschformate Abwasser (XML)](http://www.arbeitshilfen-abwasser.de/html/A7ISYBAU_ATF_XML.html) in [QGIS](https://qgis.org) sowie in Verbindung mit der QGIS-basierten Abwasserfachschale [QGEP](https://github.com/QGEP/QGEP) erstellt.  
+Eventuell könnte daraus auch ein QGIS Plugin entstehen...
 
 Aus meiner Sicht gibt es dabei zwei Ziele bzw. Aufgabenbereiche:
 
