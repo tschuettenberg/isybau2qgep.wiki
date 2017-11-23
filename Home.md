@@ -20,7 +20,7 @@ Aus meiner Sicht gibt es dabei zwei Ziele bzw. Aufgabenbereiche:
   * [x] [ISYBAU Schema referenzieren](https://github.com/tschuettenberg/isybau2qgep/wiki/ISYBAU-Schema-referenzieren)
   * [ ] [einlesen:](https://github.com/tschuettenberg/isybau2qgep/wiki/ISYBAU-XML-einlesen) `ogrinfo`
   * [ ] importieren: `ogr2ogr`
-  * [ ] mittels SQL
+  * [ ] Weiterverarbeitung mittels SQL
     * Geometrien erzeugen und 
     * Objekte ("Abwassertechnische Anlage" etc.) bilden
   * [ ] ggf. QGIS Projektdatei und Layerstile erstellen
