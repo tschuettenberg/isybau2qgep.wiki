@@ -10,7 +10,7 @@ Und wie kann man in QGIS mit den in der Abwasserwelt weit verbreiteten spezielle
 
 ## isybau2qgep
 Im Nachgang zu dieser Diskussion habe ich diese Anleitung für die Verwendung der [ISYBAU Austauschformate Abwasser (XML)](http://www.arbeitshilfen-abwasser.de/html/A7ISYBAU_ATF_XML.html) in [QGIS](https://qgis.org) sowie in Verbindung mit der QGIS-basierten Abwasserfachschale [QGEP](https://github.com/QGEP/QGEP) erstellt.  
-Eventuell könnte hieraus auch ein QGIS Plugin entstehen...
+_Eventuell könnte hieraus auch ein QGIS Plugin entstehen..._
 
 Aus meiner Sicht gibt es dabei zwei Ziele bzw. Aufgabenbereiche:
 
