@@ -8,7 +8,6 @@ Damit es funktioniert, muss im einzulesenden XML-Dokumemt auf das Schema verwies
 ```xml
 <?xml version="1.0" encoding="iso-8859-1" standalone="yes"?>
 <Identifikation xmlns="http://www.ofd-hannover.la/Identifikation"
-           <!-- Ergänzung: -->
                 xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
                 xsi:schemaLocation="http://www.ofd-hannover.la/Identifikation schema/1302-metadaten.xsd"> 
 ```
