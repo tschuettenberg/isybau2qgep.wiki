@@ -17,15 +17,19 @@ ogrinfo -ro GMLAS:C:\Users\giscoord\Downloads\isybau2qgep-master\1302_ISYBAU_XML
 
 
 PostGIS-Import, vorher Schema anlegen!
+
+? Schema anlagen mittel ogr2ogr funktioniert nicht:
+``Warning 6: dataset PG: [...] does not support layer creation option CREATE_SCHEMA``
+
+leere Tabellen im ISYBAU DB-Schema anlegen
 ```
-ogr2ogr -overwrite -lco SCHEMA=neu -f PostgreSQL PG:"host=localhost port=5434 dbname=modellschmiede password=twb user=gdm" GMLAS:Q:\gdm\isybau2qgep\ISYBAU_XML-2013-Stammdaten_Sanierung_Abnahme.xml -oo XSD=Q:\isybau_schema\1302-metadaten.xsd -oo REMOVE_UNUSED_LAYERS=NO -oo REMOVE_UNUSED_FIELDS=NO -oo EXPOSE_METADATA_LAYERS=YES -nlt CONVERT_TO_LINEAR -forceNullable
+ogr2ogr -overwrite -f PostgreSQL PG:"host=localhost port=5434 dbname=modellschmiede password=twb user=gdm schemas=neu" GMLAS:Q:\isybau_schema\1302-metadaten.xsd -oo XSD=Q:\isybau_schema\1302-metadaten.xsd -oo REMOVE_UNUSED_LAYERS=NO -oo REMOVE_UNUSED_FIELDS=NO -oo EXPOSE_METADATA_LAYERS=YES -nlt CONVERT_TO_LINEAR -forceNullable
 ```
-oder
+
+import überschreibend
 ```
 ogr2ogr -overwrite -f PostgreSQL PG:"host=localhost port=5434 dbname=modellschmiede password=twb user=gdm schemas=neu" GMLAS:Q:\gdm\isybau2qgep\ISYBAU_XML-2013-Stammdaten_Sanierung_Abnahme.xml -oo XSD=Q:\isybau_schema\1302-metadaten.xsd -oo REMOVE_UNUSED_LAYERS=NO -oo REMOVE_UNUSED_FIELDS=NO -oo EXPOSE_METADATA_LAYERS=YES -nlt CONVERT_TO_LINEAR -forceNullable
 ```
-Schemal anlagen mittel ogr2ogr funktioniert nicht:
-``Warning 6: dataset PG: [...] does not support layer creation option CREATE_SCHEMA``
 
 
 weiterer Import (-append) im angegebenen Schema
