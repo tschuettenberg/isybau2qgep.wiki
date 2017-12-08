@@ -15,9 +15,9 @@ _Eventuell könnte hieraus auch ein QGIS Plugin entstehen..._
 Aus meiner Sicht gibt es dabei zwei Ziele bzw. Aufgabenbereiche:
 
 ### 1. Einfache Anzeige und Nutzung von ISYBAU XML in QGIS
-* Verwendung des **[OGR Treibers GMLAS](http://www.gdal.org/drv_gmlas.html)** (GDAL >= 2.2) 
-* bzw. der [GML Application Schema toolbox](https://github.com/BRGM/gml_application_schema_toolbox)
-  * [x] [ISYBAU Schema referenzieren](https://github.com/tschuettenberg/isybau2qgep/wiki/ISYBAU-Schema-referenzieren)
+* Verwendung der [GML Application Schema toolbox](https://github.com/BRGM/gml_application_schema_toolbox)
+* bzw. des **[OGR Treibers GMLAS](http://www.gdal.org/drv_gmlas.html)**
+  * [siehe Voraussetzungen!](https://github.com/tschuettenberg/isybau2qgep/wiki/Voraussetzungen)
   * [ ] [einlesen:](https://github.com/tschuettenberg/isybau2qgep/wiki/ISYBAU-XML-einlesen) `ogrinfo`
   * [ ] importieren: `ogr2ogr`
   * [ ] Weiterverarbeitung mittels SQL
