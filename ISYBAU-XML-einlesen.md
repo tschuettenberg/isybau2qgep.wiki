@@ -4,7 +4,10 @@ Es braucht die Open Option "XSD", um auf das lokale Schema zu verweisen um mit d
 
 _Pfade entsprechend einem heruntergeladenen isybau2qgep Repo..._
 
-``ogrinfo -ro GMLAS:C:\Users\ts\Downloads\isybau2qgep-master\1302_ISYBAU_XML_Beispieldaten\ISYBAU_XML-2013-Stammdaten_Sanierung_Abnahme.xml -oo XSD=C:\Users\ts\Downloads\isybau2qgep-master\1302_ISYBAU_XML_Schema\1302-metadaten.xsd``
+```
+ogrinfo GMLAS:C:\Users\ts\Downloads\isybau2qgep-master\1302_ISYBAU_XML_Beispieldaten\ISYBAU_XML-2013-Stammdaten_Sanierung_Abnahme.xml 
+-oo XSD=C:\Users\ts\Downloads\isybau2qgep-master\1302_ISYBAU_XML_Schema\1302-metadaten.xsd
+```
 
 ## Resultat
 
