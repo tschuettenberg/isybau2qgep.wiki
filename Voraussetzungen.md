@@ -4,7 +4,7 @@
 
 * :exclamation: **Wenn das Ganze unter Windows mittels OSGeo4W verwendet wird, ist jedoch _GDAL 2.3 (gdal-dev)_ in Verbindung mit _Xerces-C 3.2_ notwendig!**
   * Dies wurde am [6.12.2017](https://github.com/BRGM/gml_application_schema_toolbox/issues/46#issuecomment-349606534) in OSGeo4W aktualisiert.
-  * :+1: Um dieses Update zu nutzen und ISYBAU XML-Dateien fehlerfrei [einzulesen](https://github.com/tschuettenberg/isybau2qgep/wiki/ISYBAU-XML-einlesen) ist **zuvor das Skript `gdal-env-dev.bat` in der OSGeo4W Shell auszuführen**, so dass gdal-dev für die entsprechende Session aktiviert ist!
+  * :bulb: Um dieses Update zu nutzen und ISYBAU XML-Dateien fehlerfrei [einzulesen](https://github.com/tschuettenberg/isybau2qgep/wiki/ISYBAU-XML-einlesen) ist **zuvor das Skript `gdal-env-dev.bat` in der OSGeo4W Shell auszuführen**, so dass gdal-dev für die entsprechende Session aktiviert ist!
 ```
 C:>call gdal-dev-env.bat
 [...]
@@ -15,26 +15,24 @@ GDAL 2.3.0dev, released 2017/99/99
 # ISYBAU Schema referenzieren
 ISYBAU XML verfügt zwar über Schemas [Download: http://www.arbeitshilfen-abwasser.de/html/Materialien.1.32.html](http://www.arbeitshilfen-abwasser.de/html/Materialien.1.32.html), diese sind jedoch nicht online abrufbar, sondern nur lokal nutzbar.
 
-_Die verwendeten Datein sind im Repo vorhanden, ebenso wie deren editierte Varianten._
+**Der Verweis auf das Schema des Metadaten-Bereiches `1302-metadaten.xsd` ist jeweils ausreichend, da in diesem alle weiteren Schemata eingebunden sind.**
+
+## als Treiberoption
+Damit es funktioniert, muss, wenn man den Treiber in OGR verwendet, das Schema mit der GMLAS [Open Option](http://www.gdal.org/drv_gmlas.html#open_options) `-oo XSD=<filename>` spezifiziert werden, z.B.:
+
+```
+ogrinfo GMLAS:[...] -oo XSD=1302_ISYBAU_XML_Schema\1302-metadaten.xsd
+```
+**Die Open Option überschreibt die Schema-Referenz im XML-Dokument!** (Ebenso wie die jeweilige Einstellung einer Konfigurationsdatei.)
 
 ## im XML Dokument
-Damit es funktioniert, muss im einzulesenden XML-Dokumemt auf das Schema verwiesen werden[(vgl. https://www.w3schools.com/XML/schema_schema.asp](https://www.w3schools.com/XML/schema_schema.asp) und der Anfang des XML Dokumentes ergänzt werden:
+Oder man editiert direkt das einzulesende XML-Dokument und ergänzt einen Verweis auf das Schema [(vgl. https://www.w3schools.com/XML/schema_schema.asp](https://www.w3schools.com/XML/schema_schema.asp). Dieser ist in das Element `Identifikation` am Anfang des XML Dokumentes einzufügen:
 
 ```xml
-<?xml version="1.0" encoding="iso-8859-1" standalone="yes"?>
 <Identifikation xmlns="http://www.ofd-hannover.la/Identifikation"
-                xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
-                xsi:schemaLocation="http://www.ofd-hannover.la/Identifikation schema/1302-metadaten.xsd"> 
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+    xsi:schemaLocation="http://www.ofd-hannover.la/Identifikation ../1302_ISYBAU_XML_Schema/1302-metadaten.xsd">
 ```
 _So verändert lassen sich ISYBAU XML-Datein mit dem QGIS Plugin GML Application Schema toolbox einlesen._
 
-## als Treiberoption
-Oder man spezifiziert die Schemadatei mit der GMLAS [Open Option](http://www.gdal.org/drv_gmlas.html#open_options) `XSD=filename`, wenn man den Treiber in OGR verwendet:
-
-```
-$ ogrinfo -ro GMLAS:[...]\ISYBAU_XML-2013-Stammdaten_Sanierung_Abnahme.xml -oo XSD=[...]\1302-metadaten.xsd
-```
-
 _Ein explizites Schema (XSD) kann mit dem Plugin leider (z.Zt.) nicht angegeben werden._
-
-**Der Verweis auf das Schema des Metadaten-Bereiches `1302-metadaten.xsd` ist jeweils ausreichend, da in diesem alle weiteren Schema eingebunden werden.**
