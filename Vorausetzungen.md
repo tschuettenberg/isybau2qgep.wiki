@@ -1,3 +1,8 @@
+# Software Versionen
+
+Der GMLAS Treiber ist Teil von GDAL seit der Version 2.2
+
+# ISYBAU Schema referenzieren
 ISYBAU XML verfügt zwar über Schemas [Download: http://www.arbeitshilfen-abwasser.de/html/Materialien.1.32.html](http://www.arbeitshilfen-abwasser.de/html/Materialien.1.32.html), diese sind jedoch nicht online abrufbar, sondern nur lokal nutzbar.
 
 _Die verwendeten Datein sind im Repo vorhanden, ebenso wie deren editierte Varianten._
