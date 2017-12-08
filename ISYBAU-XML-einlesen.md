@@ -2,7 +2,7 @@
 
 Es braucht die Open Option "XSD", um auf das lokale Schema zu verweisen [s.o.](https://github.com/tschuettenberg/isybau2qgep/wiki/Voraussetzungen#isybau-schema-referenzieren), um mit dem OGR Treiber GMLAS eine ISYBAU XML-Datei zu öffnen, Dokumentation: [http://www.gdal.org/drv_gmlas.html](http://www.gdal.org/drv_gmlas.html)  
 
-_Pfade relativ, entsprechend einem heruntergeladenen isybau2qgep Repo..._
+_OSGeo4W Shell: Pfade relativ, entsprechend einem heruntergeladenen isybau2qgep Repo..._
 
 ```
 ogrinfo GMLAS:1302_ISYBAU_XML_Beispieldaten\ISYBAU_XML-2013-Stammdaten_Sanierung_Abnahme.xml 
