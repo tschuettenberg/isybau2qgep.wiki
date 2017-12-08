@@ -3,7 +3,7 @@
 * _Der GMLAS Treiber ist Teil von GDAL seit der Version 2.2 und benötigt die Bibliothek Xerces-C ab Version 3.1._
 
 * :exclamation: **Wenn das Ganze unter Windows mittels OSGeo4W verwendet wird, ist jedoch _GDAL 2.3 (gdal-dev)_ in Verbindung mit _Xerces-C 3.2_ notwendig!**
-  * Dies wurde am [6.12.2017](https://github.com/BRGM/gml_application_schema_toolbox/issues/46#issuecomment-349606534) in OSGeo4W aktualisiert.
+  * OSGeo4W ist am [6.12.2017](https://github.com/BRGM/gml_application_schema_toolbox/issues/46#issuecomment-349606534) entsprechend aktualisiert worden.
   * :bulb: Um dieses Update zu nutzen und ISYBAU XML-Dateien fehlerfrei [einzulesen](https://github.com/tschuettenberg/isybau2qgep/wiki/ISYBAU-XML-einlesen) ist **zuvor das Skript `gdal-env-dev.bat` in der OSGeo4W Shell auszuführen**, so dass gdal-dev für die entsprechende Session aktiviert ist!
 ```
 C:>call gdal-dev-env.bat
