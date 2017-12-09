@@ -23,7 +23,7 @@ ogrinfo PG:"host=localhost port=5432 dbname=testdb password=xyz user=twb" -sql "
 ogr2ogr -f PostgreSQL PG:"host=localhost port=5432 dbname=testdb password=xyz user=twb schemas=isybau" 
 GMLAS:1302_ISYBAU_XML_Schema\1302-metadaten.xsd -oo XSD=1302_ISYBAU_XML_Schema\1302-metadaten.xsd
 ```
-* Dadurch werden alle 62 Tabellen des ISYBAU 2013 Schemas in der PostgreSQL Datenbank angelegt. Dies ist jedoch keine zwingende Vorraussetzung für einen Datenimport.
+* Dadurch werden alle 62 Tabellen des ISYBAU XML 2013 Schemas in der PostgreSQL Datenbank angelegt. Dies ist jedoch keine zwingende Vorraussetzung für einen Datenimport.
 
 #### Import einer ISYBAU XML-Datei
 ```
@@ -32,7 +32,7 @@ GMLAS:1302_ISYBAU_XML_Beispieldaten\ISYBAU_XML-2013-Stammdaten_Sanierung_Abnahme
 -oo XSD=1302_ISYBAU_XML_Schema\1302-metadaten.xsd 
 -oo REMOVE_UNUSED_LAYERS=YES -oo REMOVE_UNUSED_FIELDS=YES -forceNullable
 ```
-* Dadurch werden die Tabellen und Felder des ISYBAU 2013 Schemas in der PostgreSQL Datenbank angelegt, die im XML-Dokunent vorkommen.
+* Dadurch werden nur die Tabellen und Felder des ISYBAU XML 2013 Schemas in der PostgreSQL Datenbank angelegt, die im XML-Dokunent vorkommen.
 
 * zusätzliche Optionen:
   * `-forceNullable` Die im Quellschema bestehenden NOT NULL Constraints _nicht_ in die Zieltabellen übertragen.
@@ -41,12 +41,6 @@ GMLAS:1302_ISYBAU_XML_Beispieldaten\ISYBAU_XML-2013-Stammdaten_Sanierung_Abnahme
   * `-oo REMOVE_UNUSED_FIELDS=NO`
   * `-oo EXPOSE_METADATA_LAYERS=YES`
 
-
-```
-ogr2ogr -overwrite -f PostgreSQL PG:"host=localhost port=5432 dbname=kanal password=xyz user=twb schemas=isybau" 
-GMLAS:Q:\isybau_schema\1302-metadaten.xsd -oo XSD=Q:\isybau_schema\1302-metadaten.xsd -oo REMOVE_UNUSED_LAYERS=NO 
--oo REMOVE_UNUSED_FIELDS=NO -oo EXPOSE_METADATA_LAYERS=YES -nlt CONVERT_TO_LINEAR -forceNullable
-```
 
 #### (weiterer) Import im angegebenen Schema (_-append_)
 ```
