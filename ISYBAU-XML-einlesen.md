@@ -29,7 +29,8 @@ GMLAS:1302_ISYBAU_XML_Schema\1302-metadaten.xsd -oo XSD=1302_ISYBAU_XML_Schema\1
 ```
 ogr2ogr -f PostgreSQL PG:"host=localhost port=5432 dbname=testdb password=xyz user=twb schemas=isybau" 
 GMLAS:1302_ISYBAU_XML_Beispieldaten\ISYBAU_XML-2013-Stammdaten_Sanierung_Abnahme.xml 
--oo XSD=1302_ISYBAU_XML_Schema\1302-metadaten.xsd -oo REMOVE_UNUSED_LAYERS=YES -oo REMOVE_UNUSED_FIELDS=YES -forceNullable
+-oo XSD=1302_ISYBAU_XML_Schema\1302-metadaten.xsd 
+-oo REMOVE_UNUSED_LAYERS=YES -oo REMOVE_UNUSED_FIELDS=YES -forceNullable
 ```
 * Dadurch werden die Tabellen und Felder des ISYBAU 2013 Schemas in der PostgreSQL Datenbank angelegt, die im XML-Dokunent vorkommen.
 
