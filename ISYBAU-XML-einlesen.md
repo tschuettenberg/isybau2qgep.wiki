@@ -14,18 +14,25 @@ _OSGeo4W Shell: Pfade relativ, entsprechend einem heruntergeladenen isybau2qgep 
 * Mit ein und dem selben Eingangsschema führt das natürlich immer zum selben Ergebnis. Das bedeutet, die Layerbezeichnungen von ISYBAU-Importen sind vorhersehbar, was für die standardisierte Weiterverarbeitung von Vorteil ist!
 
 ### PostGIS Datenbankimport
-_Mit OGR kann kein PostgreSQL Schema angelegt werden_
+Zunächst Schema anlegen, sonst erfolgt der Import in `public`.
+```
+ogrinfo PG:"host=localhost port=5432 dbname=testdb password=xyz user=twb" -sql "CREATE SCHEMA isybau"
+```
+#### leere Tabellen des ISYBAU Schemas anlegen (optional)
+```
+ogr2ogr -f PostgreSQL PG:"host=localhost port=5432 dbname=testdb password=xyz user=twb schemas=isybau" 
+GMLAS:1302_ISYBAU_XML_Schema\1302-metadaten.xsd -oo XSD=1302_ISYBAU_XML_Schema\1302-metadaten.xsd
+```
+* Dadurch werden alle 62 Tabellen des ISYBAU 2013 Schemas in der PostgreSQL Datenbank angelegt. Dies ist jedoch keine zwingende Vorraussetzung für einen Datenimport.
 
-? Schema anlagen mittel ogr2ogr funktioniert nicht:
-``Warning 6: dataset PG: [...] does not support layer creation option CREATE_SCHEMA``
-
-#### Import (mindestens erforderliche Parmeter)
+#### Import einer ISYBAU XML-Datei
 ```
 ogr2ogr -f PostgreSQL PG:"host=localhost port=5432 dbname=testdb password=xyz user=twb schemas=isybau" 
 GMLAS:1302_ISYBAU_XML_Beispieldaten\ISYBAU_XML-2013-Stammdaten_Sanierung_Abnahme.xml 
--oo XSD=1302_ISYBAU_XML_Schema\1302-metadaten.xsd -forceNullable
+-oo XSD=1302_ISYBAU_XML_Schema\1302-metadaten.xsd -oo REMOVE_UNUSED_LAYERS=YES -oo REMOVE_UNUSED_FIELDS=YES -forceNullable
 ```
-* Dadurch werden alle 62 Tabellen des ISYBAU 2013 Schemas in der PostgreSQL Datenbank angelegt und mit dem Inhalt der XML-Datei befüllt.
+* Dadurch werden die Tabellen und Felder des ISYBAU 2013 Schemas in der PostgreSQL Datenbank angelegt, die im XML-Dokunent vorkommen.
+
 * zusätzliche Optionen:
   * `-forceNullable` Die im Quellschema bestehenden NOT NULL Constraints _nicht_ in die Zieltabellen übertragen.
   * `-overwrite`
@@ -33,10 +40,8 @@ GMLAS:1302_ISYBAU_XML_Beispieldaten\ISYBAU_XML-2013-Stammdaten_Sanierung_Abnahme
   * `-oo REMOVE_UNUSED_FIELDS=NO`
   * `-oo EXPOSE_METADATA_LAYERS=YES`
 
-#### leere Tabellen im ISYBAU DB-Schema anlegen
-```
-ogr2ogr -f PostgreSQL PG:"host=localhost port=5432 dbname=testdb password=xyz user=twb schemas=isybau" GMLAS:1302_ISYBAU_XML_Schema\1302-metadaten.xsd -oo XSD=1302_ISYBAU_XML_Schema\1302-metadaten.xsd
 
+```
 ogr2ogr -overwrite -f PostgreSQL PG:"host=localhost port=5432 dbname=kanal password=xyz user=twb schemas=isybau" 
 GMLAS:Q:\isybau_schema\1302-metadaten.xsd -oo XSD=Q:\isybau_schema\1302-metadaten.xsd -oo REMOVE_UNUSED_LAYERS=NO 
 -oo REMOVE_UNUSED_FIELDS=NO -oo EXPOSE_METADATA_LAYERS=YES -nlt CONVERT_TO_LINEAR -forceNullable
