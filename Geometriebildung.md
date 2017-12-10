@@ -1,11 +1,14 @@
 * Nach dem [Import](https://github.com/tschuettenberg/isybau2qgep/wiki/ISYBAU-XML-einlesen) der ISYBAU XML-Datei besteht der Datenbankinhalt ausschließlich aus geometrielosen Tabellen. 
-* Die Geomerie der Abwassertechnischen Anlagen muss in einem sparaten Schritt mittels SQL aus den vorhandenen Koordinaten gebildet werden. Tabellen mit Koordinaten sind:
-  * 
+* Die Geomerie der Abwassertechnischen Anlagen muss in einem sparaten Schritt mittels SQL aus den vorhandenen Koordinaten gebildet werden.
+  * das Bezugssystem der Koordinaten wird im Feld [`geometrie_crslage`](http://www.arbeitshilfen-abwasser.de/html/ISYBAU_Austauschformate_Abwasser.14.08.html#719922) am Ende der Tabelle `identifikati_datenkollekti_stammdatenkol_abwassertechnanlage` dokumentiert.  
+  * _Jedoch nicht als EPSG-Code, sondern gemäß der CRS-Liste der ADV (GeoInfoDok 6.0.1)  
+z.B. `DE_DHDN_3GK2`= DHDN, Gauß-Krüger-3-Grad-Streifen, 2. Streifen; `ETRS89_UTM32`= ETRS89, UTM; zone 32_
+* Die Geometriebildungen sind in [geometriebildung_25832.sql](https://github.com/tschuettenberg/isybau2qgep/blob/master/geometriebildung_25832.sql) bzw. [geometriebildung_4647.sql](https://github.com/tschuettenberg/isybau2qgep/blob/master/geometriebildung_4647.sql) zusammengefasst.
+  * _Die ISYBAU Beispieldaten besitzen UTM Koordinaten mit Zone **EPSG:4647**!_
 * Das Ergebnis kann in QGIS als Vektorlayer geladen werden und auch wieder mit den importierten, untereinander referenzierten Tabellen verknüpft werden. 
 
 ## KNOTEN 
 ### Bildung von Punktgeometrien  
-_Achtung:_ nicht deckungsgleich mit "Abwassertechnische Anlagen", mehrere Punkte pro Anlage (SMP, DMP, etc.) möglich!
 ```sql
 SELECT 
   st_setsrid(st_makepoint(kp.rechtswert, kp.hochwert), 25832)::geometry(Point,25832) AS p_geom_2d
