@@ -1,5 +1,5 @@
 * Nach dem [Import](https://github.com/tschuettenberg/isybau2qgep/wiki/ISYBAU-XML-einlesen) der ISYBAU XML-Datei besteht der Datenbankinhalt ausschließlich aus geometrielosen Tabellen. 
-* Die Geomerie der Abwassertechnischen Anlagen muss in einem sparaten Schritt mittels SQL aus den vorhandenen Koordinaten gebildet werden.
+* Die Geomerie der [Abwassertechnischen Anlagen](https://github.com/tschuettenberg/isybau2qgep/wiki/Abwassertechnische-Anlagen) muss anschließend mittels SQL aus Koordinaten gebildet werden.
   * das Bezugssystem der Koordinaten wird im Feld [`geometrie_crslage`](http://www.arbeitshilfen-abwasser.de/html/ISYBAU_Austauschformate_Abwasser.14.08.html#719922) am Ende der Tabelle `identifikati_datenkollekti_stammdatenkol_abwassertechnanlage` dokumentiert.  
   * _Jedoch nicht als EPSG-Code, sondern gemäß der CRS-Liste der ADV (GeoInfoDok 6.0.1)  
 z.B. `DE_DHDN_3GK2`= DHDN, Gauß-Krüger-3-Grad-Streifen, 2. Streifen; `ETRS89_UTM32`= ETRS89, UTM; zone 32_
