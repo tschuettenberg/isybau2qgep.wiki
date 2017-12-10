@@ -18,12 +18,11 @@ Aus meiner Sicht gibt es dabei zwei Ziele bzw. Aufgabenbereiche:
 * Verwendung der [GML Application Schema toolbox](https://github.com/BRGM/gml_application_schema_toolbox)
 * bzw. des **[OGR Treibers GMLAS](http://www.gdal.org/drv_gmlas.html)**
   * [siehe Voraussetzungen!](https://github.com/tschuettenberg/isybau2qgep/wiki/Voraussetzungen)
-  * [ ] [einlesen:](https://github.com/tschuettenberg/isybau2qgep/wiki/ISYBAU-XML-einlesen) `ogrinfo`
-  * [ ] importieren: `ogr2ogr`
-  * [ ] Weiterverarbeitung mittels SQL
+  * [einlesen und DB Import:](https://github.com/tschuettenberg/isybau2qgep/wiki/ISYBAU-XML-einlesen)
+  * Weiterverarbeitung mittels SQL
     * Geometrien erzeugen und 
     * Objekte ("Abwassertechnische Anlage" etc.) bilden
-  * [ ] ggf. QGIS Projektdatei und Layerstile erstellen
+  * ggf. QGIS Projektdatei und Layerstile erstellen
 
 ### 2. Migration ins QGEP Schema
 * Schema-zu-Schema Transfer mit SQL
