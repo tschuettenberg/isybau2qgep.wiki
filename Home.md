@@ -20,8 +20,8 @@ Aus meiner Sicht gibt es dabei zwei Ziele bzw. Aufgabenbereiche:
   * [siehe Voraussetzungen!](https://github.com/tschuettenberg/isybau2qgep/wiki/Voraussetzungen)
   * [einlesen und DB Import:](https://github.com/tschuettenberg/isybau2qgep/wiki/ISYBAU-XML-einlesen)
   * Weiterverarbeitung mittels SQL
-    * Geometrien erzeugen und 
-    * Objekte ("Abwassertechnische Anlage" etc.) bilden
+    * [Geometrien erzeugen](https://github.com/tschuettenberg/isybau2qgep/wiki/Geometriebildung) 
+    * [Objekte ("Abwassertechnische Anlage" etc.) bilden](https://github.com/tschuettenberg/isybau2qgep/wiki/Abwassertechnische-Anlagen)
     * Prüfung der Datenqualität, Validierung
   * ggf. QGIS Projektdatei und Layerstile erstellen
 
