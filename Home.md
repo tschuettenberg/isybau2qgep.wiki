@@ -22,6 +22,7 @@ Aus meiner Sicht gibt es dabei zwei Ziele bzw. Aufgabenbereiche:
   * Weiterverarbeitung mittels SQL
     * Geometrien erzeugen und 
     * Objekte ("Abwassertechnische Anlage" etc.) bilden
+    * Prüfung der Datenqualität, Validierung
   * ggf. QGIS Projektdatei und Layerstile erstellen
 
 ### 2. Migration ins QGEP Schema
