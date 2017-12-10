@@ -52,4 +52,5 @@ _(vgl. Checkboxes der GML App Schema Toolbox)_:
 ***
 
 #### ToDo
+* Konfigurationsdatei
 * mehrere Importe in das gleiche Schema (_-append_) -> Zusammenführen von ISYBAU XML Dateien
