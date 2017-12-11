@@ -25,9 +25,10 @@ SELECT (SELECT p_1.parent_ogr_pkid
 FROM isybau.ident_daten_stamm_abwasanlag_geome_geome_polygo_polygo_kante pk,
      isybau.ident_daten_stammd_abwassanlage_geomet_geomet_polygo_polygon p
   WHERE pk.parent_ogr_pkid::text = p.ogr_pkid::text 
-  AND p.polygonart = 3 -- V105: 3=Polylinie eines Objektes (offen)
+    AND p.polygonart = 3 -- V105: 3=Polylinie eines Objektes (offen)
 GROUP BY pk.parent_ogr_pkid;
 ```
+* _Kanten sind immer in der durch die Topologie festgelegte Fließrichtung zu dokumentieren._
 
 ## KNOTEN 
 ### Bildung von Punktgeometrien  
@@ -46,6 +47,6 @@ SELECT (SELECT p_1.parent_ogr_pkid
 FROM isybau.ident_daten_stamm_abwasanlag_geome_geome_polygo_polygo_kante pk,
      isybau.ident_daten_stammd_abwassanlage_geomet_geomet_polygo_polygon p
   WHERE pk.parent_ogr_pkid::text = p.ogr_pkid::text 
-  AND (p.polygonart = ANY (ARRAY[1, 2])) -- V105: 1=innerer Polygonring (geschlossen), 2=äußerer Polyring eines Objektes (geschlossen)
+    AND (p.polygonart = ANY (ARRAY[1, 2])) -- V105: 1=innerer Polygonring (geschlossen), 2=äußerer Polyring eines Objektes (geschlossen)
 GROUP BY pk.parent_ogr_pkid;
 ```
