@@ -7,6 +7,28 @@ z.B. `DE_DHDN_3GK2`= DHDN, Gauß-Krüger-3-Grad-Streifen, 2. Streifen; `ETRS89_U
   * _Die ISYBAU Beispieldaten besitzen UTM Koordinaten mit Zone **EPSG:4647**!_
   * _Da bei einem Import mit `-overwrite` auch alle Views gelöscht werden, könnte man sie in eigenes Schema auslagern_ (z.B. "`qgisybau`").
 
+## KANTEN
+### Bildung geradliniger (Strecken-)Geometrien 
+```sql
+SELECT kk.parent_ogr_pkid,
+  st_setsrid(st_makeline(st_makepoint(kk.start_rechtswert, kk.start_hochwert), 
+  st_makepoint(kk.ende_rechtswert, kk.ende_hochwert)), 25832)::geometry(LineString,25832) AS l_geom_2d
+FROM isybau.identi_datenk_stammd_abwassanlage_geomet_geomet_kanten_kante kk
+```
+### sowie von (Poly-)Linien mit Knickpunkten, aus mehreren Abschnitten
+```sql
+SELECT (SELECT p_1.parent_ogr_pkid
+         FROM isybau.ident_daten_stammd_abwassanlage_geomet_geomet_polygo_polygon p_1
+         WHERE pk.parent_ogr_pkid::text = p_1.ogr_pkid::text) AS parent_ogr_pkid,
+       st_setsrid(st_makeline(st_makeline(st_makepoint(pk.start_rechtswert, pk.start_hochwert), 
+       st_makepoint(pk.ende_rechtswert, pk.ende_hochwert))), 25832)::geometry(LineString,25832) AS l_geom_2d
+FROM isybau.ident_daten_stamm_abwasanlag_geome_geome_polygo_polygo_kante pk,
+     isybau.ident_daten_stammd_abwassanlage_geomet_geomet_polygo_polygon p
+  WHERE pk.parent_ogr_pkid::text = p.ogr_pkid::text 
+  AND p.polygonart = 3 -- V105: 3=Polylinie eines Objektes (offen)
+GROUP BY pk.parent_ogr_pkid;
+```
+
 ## KNOTEN 
 ### Bildung von Punktgeometrien  
 ```sql
@@ -25,27 +47,5 @@ FROM isybau.ident_daten_stamm_abwasanlag_geome_geome_polygo_polygo_kante pk,
      isybau.ident_daten_stammd_abwassanlage_geomet_geomet_polygo_polygon p
   WHERE pk.parent_ogr_pkid::text = p.ogr_pkid::text 
   AND (p.polygonart = ANY (ARRAY[1, 2])) -- V105: 1=innerer Polygonring (geschlossen), 2=äußerer Polyring eines Objektes (geschlossen)
-GROUP BY pk.parent_ogr_pkid;
-```
-
-## KANTEN
-### Bildung von einfachen Liniengeometrien (Strecken)
-```sql
-SELECT kk.parent_ogr_pkid,
-  st_setsrid(st_makeline(st_makepoint(kk.start_rechtswert, kk.start_hochwert), 
-  st_makepoint(kk.ende_rechtswert, kk.ende_hochwert)), 25832)::geometry(LineString,25832) AS l_geom_2d
-FROM isybau.identi_datenk_stammd_abwassanlage_geomet_geomet_kanten_kante kk
-```
-#### sowie von Polylinien aus mehreren Abschnitten
-```sql
-SELECT (SELECT p_1.parent_ogr_pkid
-         FROM isybau.ident_daten_stammd_abwassanlage_geomet_geomet_polygo_polygon p_1
-         WHERE pk.parent_ogr_pkid::text = p_1.ogr_pkid::text) AS parent_ogr_pkid,
-       st_setsrid(st_makeline(st_makeline(st_makepoint(pk.start_rechtswert, pk.start_hochwert), 
-       st_makepoint(pk.ende_rechtswert, pk.ende_hochwert))), 25832)::geometry(LineString,25832) AS l_geom_2d
-FROM isybau.ident_daten_stamm_abwasanlag_geome_geome_polygo_polygo_kante pk,
-     isybau.ident_daten_stammd_abwassanlage_geomet_geomet_polygo_polygon p
-  WHERE pk.parent_ogr_pkid::text = p.ogr_pkid::text 
-  AND p.polygonart = 3 -- V105: 3=Polylinie eines Objektes (offen)
 GROUP BY pk.parent_ogr_pkid;
 ```
