@@ -5,7 +5,7 @@
 z.B. `DE_DHDN_3GK2`= DHDN, Gauß-Krüger-3-Grad-Streifen, 2. Streifen; `ETRS89_UTM32`= ETRS89, UTM; zone 32_
 * Die Geometriebildungen sind in [geometriebildung_25832.sql](https://github.com/tschuettenberg/isybau2qgep/blob/master/geometriebildung_25832.sql) bzw. [geometriebildung_4647.sql](https://github.com/tschuettenberg/isybau2qgep/blob/master/geometriebildung_4647.sql) zusammengefasst.
   * _Die ISYBAU Beispieldaten besitzen UTM Koordinaten mit Zone **EPSG:4647**!_
-* Das Ergebnis kann in QGIS als Vektorlayer geladen werden und auch wieder mit den importierten, untereinander referenzierten Tabellen verknüpft werden. 
+  * _Da bei einem Import mit `-overwrite` auch alle Views gelöscht werden, könnte man sie in eigenes Schema auslagern_ (z.B. "`qgisybau`").
 
 ## KNOTEN 
 ### Bildung von Punktgeometrien  
