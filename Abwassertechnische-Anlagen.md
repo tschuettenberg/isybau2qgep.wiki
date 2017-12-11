@@ -1,6 +1,6 @@
-Abwassertechnische Anlagen werden gemäß der [ISYBAU-Austauschformate Abwasser](http://www.arbeitshilfen-abwasser.de/html/ISYBAU_Austauschformate_Abwasser.14.08.html) grundsätzlich in Kanten und Knoten differenziert.
-
-Die SQL Skripte [aa_knoten.sql](https://github.com/tschuettenberg/isybau2qgep/blob/master/aa_knoten.sql) und [aa_kanten.sql]() setzen auf die mittels des QGR Treibers GMLAS [importierten](https://github.com/tschuettenberg/isybau2qgep/wiki/ISYBAU-XML-einlesen) ISYBAU XML-Daten aud und dienen der Bildung dieser Abwassertechnischen Anlagen in Verbindung mit ihrer [Geometrie](https://github.com/tschuettenberg/isybau2qgep/wiki/Geometriebildung) zur Erzeugung von PostGIS-Layern.
+* Abwassertechnische Anlagen werden gemäß der [ISYBAU-Austauschformate Abwasser](http://www.arbeitshilfen-abwasser.de/html/ISYBAU_Austauschformate_Abwasser.14.08.html) grundsätzlich in Kanten und Knoten differenziert.
+* Die SQL Skripte [aa_knoten.sql](https://github.com/tschuettenberg/isybau2qgep/blob/master/aa_knoten.sql) und [aa_kanten.sql]() setzen auf die mittels des QGR Treibers GMLAS [importierten](https://github.com/tschuettenberg/isybau2qgep/wiki/ISYBAU-XML-einlesen) ISYBAU XML-Daten auf und dienen der Bildung dieser Abwassertechnischen Anlagen in Verbindung mit ihrer [Geometrie](https://github.com/tschuettenberg/isybau2qgep/wiki/Geometriebildung) zur Erzeugung von PostGIS-Layern.
+* _Da bei einem Import mit `-overwrite` auch alle Views gelöscht werden, könnte man diese in ein eigenes Schema auslagern_ (z.B. "`qgisybau`").
 
 ## KNOTEN
 1. punktförmig dargestellte **Schächte** (S), repräsentiert durch den Schachtmittelpunkt.
