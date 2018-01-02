@@ -7,6 +7,7 @@
   * GML Application Schema Toolbox (0.8.4?), qgis_project_writer:
  https://github.com/BRGM/gml_application_schema_toolbox/blob/master/gml_application_schema_toolbox/gml2relational/qgis_project_writer.py
   * GML Application Schema Toolbox, load_gmlas_in_qgis: https://github.com/BRGM/gml_application_schema_toolbox/blob/master/gml_application_schema_toolbox/core/load_gmlas_in_qgis.py
+* **https://github.com/opengisch/projectgenerator**
 
 ## Migration zu QGEP
 siehe:
