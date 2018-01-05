@@ -37,9 +37,9 @@ GMLAS:1302_ISYBAU_XML_Beispieldaten\ISYBAU_XML-2013-Stammdaten_Sanierung_Abnahme
 #### zusätzliche [GMLAS](http://gdal.org/drv_gmlas.html) und [ogr2ogr](http://www.gdal.org/ogr2ogr.html) Optionen 
 
 _(vgl. Checkboxes der GML App Schema Toolbox)_:
-  * `-oo SCHEMA_FULL_CHECKING={YES|NO}` Whether to be pedantic with XSD checking or to be forgiving e.g. if the invalid part of the schema is not referenced in the main document. Defaults to NO.
-  * `-oo VALIDATE={YES|NO}`: whether the document should be validated against the schemas. Validation is done at dataset opening. Default is NO.
-    * `-oo FAIL_IF_VALIDATION_ERROR={YES|NO}`: Whether a validation error should cause dataset opening to fail. (only used if VALIDATE=YES) Default is NO.
+  * `-oo SCHEMA_FULL_CHECKING={NO|YES}` Whether to be pedantic with XSD checking or to be forgiving e.g. if the invalid part of the schema is not referenced in the main document. Defaults to NO.
+  * `-oo VALIDATE={NO|YES}`: whether the document should be validated against the schemas. Validation is done at dataset opening. Default is NO.
+    * `-oo FAIL_IF_VALIDATION_ERROR={NO|YES}`: Whether a validation error should cause dataset opening to fail. (only used if VALIDATE=YES) Default is NO.
   * `-oo REMOVE_UNUSED_LAYERS={NO|YES}` Im XML nicht vorkommende Layer nicht mit ausgeben, Voreinstellung NO.
   * `-oo REMOVE_UNUSED_FIELDS={NO|YES}` Im XML nicht vorkommende Felder nicht mit ausgeben, Voreinstellung NO.
   * `-forceNullable` Die im Quellschema bestehenden NOT NULL Constraints _nicht_ in die Zieltabellen übertragen, d.h. weniger strikt als das Schema verlangt.
