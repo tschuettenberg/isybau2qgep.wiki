@@ -11,7 +11,7 @@ _OSGeo4W Shell: Pfade relativ, entsprechend einem [heruntergeladenen](https://gi
 
 * Layernamen (z.B. ``identifika_datenkolle_zustandsda_inspiziertabwassertecanlage``) werden durch GMLAS jeweils aus den XML-Elementen (Tabellen), zwischen denen nur 1:1-Relationen bestehen, aneinander gereiht.
   * Der Treiber versucht dabei immer eindeutige Layernamen aus maximal 64 Zeichen zu bilden (mittels Abkürzungs-Logik und laufenden Nummern, falls doch Duplikate auftreten). - _(vgl. [#38](https://github.com/BRGM/gml_application_schema_toolbox/issues/38#issuecomment-342856004))_
-* Mit ein und dem selben Eingangsschema führt das natürlich immer zum selben Ergebnis. Das bedeutet, die Layerbezeichnungen von ISYBAU-Importen sind vorhersehbar, was für die standardisierte [Weiterverarbeitung]() von Vorteil ist!
+* Mit ein und dem selben Eingangsschema führt das natürlich immer zum selben Ergebnis. Das bedeutet, die Layerbezeichnungen von ISYBAU-Importen sind vorhersehbar, was für die standardisierte [Weiterverarbeitung](https://github.com/tschuettenberg/isybau2qgep/wiki/Geometriebildung) von Vorteil ist!
 
 ## PostGIS Datenbankimport
 Zunächst Schema anlegen, sonst erfolgt der Import in `public`.  
