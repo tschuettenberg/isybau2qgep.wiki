@@ -5,7 +5,7 @@ Es braucht die Open Option "XSD", um auf das lokale Schema zu verweisen [s.o.](h
 ogrinfo GMLAS:1302_ISYBAU_XML_Beispieldaten\ISYBAU_XML-2013-Stammdaten_Sanierung_Abnahme.xml 
 -oo XSD=1302_ISYBAU_XML_Schema\1302-metadaten.xsd
 ```
-_OSGeo4W Shell: Pfade relativ, entsprechend einem heruntergeladenen isybau2qgep Repo..._
+_OSGeo4W Shell: Pfade relativ, entsprechend einem [heruntergeladenen](https://github.com/tschuettenberg/isybau2qgep/archive/master.zip) isybau2qgep Repo... (ggf. [GDAL Version](https://github.com/tschuettenberg/isybau2qgep/wiki/Voraussetzungen#software-versionen) beachten!)_
 
 ### Resultat
 
