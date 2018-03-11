@@ -38,7 +38,9 @@ In einem XML-ISYBAU-Austauschformat wird zwischen fünf Datenbereichen unterschi
     * identifi_datenkol_zustands_filme_film_filmobjekte_**`filmobjekt`**
 
 ### Hydraulische Daten
+[...]
 ### Betriebsdaten
+[...]
 
 ## Referenzlisten
 Referenzlisten werden zentral geführt. Dadurch werden Redundanzen weitestgehend ausgeschlossen. Jeder Referenzliste ist eine eindeutige Nummer zugeordnet. Die Referenzlisten sind als SimpleTypes in einem zentralen XML-Schema zusammengefasst und werden an den erforderlichen Stellen eingebunden. 
