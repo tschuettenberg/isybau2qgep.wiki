@@ -1,4 +1,4 @@
 * Die Struktur der Inspektions- und Zustandsdaten ist objektbezogen _(vgl. [Arbeitshilfen Abwasser](https://github.com/tschuettenberg/isybau2qgep/wiki/Abwassertechnische-Anlagen))._ 
-* Auf Objektebene ([Abwassertechnische Anlagen](https://github.com/tschuettenberg/isybau2qgep/wiki/Abwassertechnische-Anlagen)) wird zwischen **Rohrleitungen** (Haltungen und Leitungen), **Knoten** und **Bauwerken** unterschieden.
+* Auf Objektebene (s. [Abwassertechnische Anlagen](https://github.com/tschuettenberg/isybau2qgep/wiki/Abwassertechnische-Anlagen)) wird zwischen **Rohrleitungen** (Haltungen und Leitungen), **Knoten** (d.h. Schächten) und **Bauwerken** unterschieden.
 * Die SQL Skripte [ia_rohr.sql]() und [ia_knoten.sql]() setzen auf den mittels des QGR Treibers GMLAS [importierten](https://github.com/tschuettenberg/isybau2qgep/wiki/ISYBAU-XML-einlesen) ISYBAU XML-Daten auf und dienen zur Darstellung der Inspektionsdaten. 
   * Die relative Stationierung der Feststellungen wird dabei auf die [Geometrie](https://github.com/tschuettenberg/isybau2qgep/wiki/Geometriebildung) der zugehörigen "Inspizierten Abwassertechnischen Anlagen" bezogen.
