@@ -10,5 +10,5 @@
 * (ggf.) Dokumente
 
 ### Zustandsdaten & Stationierung
-* Die eigentlichen Zustandsdaten bestehen aus n Feststellungen pro Inspektion bzw. Anlage sowie deren Kodierung und Klassifizierung.
+* Die eigentlichen Zustandsdaten bestehen aus `n` **Feststellungen** pro Inspektion bzw. Anlage sowie deren Kodierung und Klassifizierung.
 * Die einzelnen Feststellungen einer Inspektion können anhand ihrer Stationierung mittels linearer Referenzierung auf der [Geometrie](https://github.com/tschuettenberg/isybau2qgep/wiki/Geometriebildung) der zugehörigen Anlage als Punkte oder Linienabschnitte verortet werden.
