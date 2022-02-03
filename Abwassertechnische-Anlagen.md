@@ -1,3 +1,5 @@
+**Hinweis: Die Skripte wurde basierend auf ISYBAU XML-2013 entwickelt!**
+
 * Abwassertechnische Anlagen werden gemäß der [ISYBAU-Austauschformate Abwasser](http://www.arbeitshilfen-abwasser.de/html/ISYBAU_Austauschformate_Abwasser.14.08.html) grundsätzlich in Kanten und Knoten differenziert und bilden den Hauptbestandteil der sog. Stammdaten.
   * _vgl. [ISYBAU Glossar](http://www.arbeitshilfen-abwasser.de/html/A12Glossar.html)_
 * Die SQL Skripte [aa_kante.sql](https://github.com/tschuettenberg/isybau2qgep/blob/master/aa_kante.sql) und [aa_knoten.sql](https://github.com/tschuettenberg/isybau2qgep/blob/master/aa_knoten.sql) setzen auf die mittels des QGR Treibers GMLAS [importierten](https://github.com/tschuettenberg/isybau2qgep/wiki/ISYBAU-XML-einlesen) ISYBAU XML-Daten auf und dienen der Bildung dieser Abwassertechnischen Anlagen in Verbindung mit ihrer [Geometrie](https://github.com/tschuettenberg/isybau2qgep/wiki/Geometriebildung) zur Erzeugung von PostGIS-Layern.
