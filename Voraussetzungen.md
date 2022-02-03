@@ -14,8 +14,8 @@ GDAL 2.3.0dev, released 2017/99/99
 # ISYBAU XML-2013
 
 **Hinweise:**
-1. :exclamation: Die Entwicklungen in diesem Repo erfolgten 2017 ausschließlich basierend auf ISYBAU XML-2013.
-2. :exclamation: Eventuelle Strukturänderungen in ISYBAU XML-2017 könnten zu Fehlern in den Skripten zur Ableitung der Abwassertechnischen Anlagen führen.
+1. :exclamation: Die Entwicklungen in diesem Repo erfolgten 2017 ausschließlich basierend auf ISYBAU XML-2013 (Formatversion 2013-02).
+2. :exclamation: Eventuelle Strukturänderungen in ISYBAU XML-2017 (Formatversion 2017-07) könnten zu Fehlern in den Skripten zur Ableitung der Abwassertechnischen Anlagen führen.
 
 # ISYBAU Schema referenzieren
 ISYBAU XML verfügt zwar über Schemas [Download: http://www.arbeitshilfen-abwasser.de/html/Materialien.1.32.html](http://www.arbeitshilfen-abwasser.de/html/Materialien.1.32.html), diese sind jedoch nicht online abrufbar, sondern nur lokal nutzbar.
