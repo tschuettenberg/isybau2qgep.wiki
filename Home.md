@@ -9,6 +9,9 @@ D.h. wie kann QGIS spezielle Fachsoftware (Fachschalen) ersetzen, bzw. welche Fu
 Und wie kann man in QGIS mit den in der Abwasserwelt weit verbreiteten speziellen Datenformaten und Schnittstellen, wie z.B. ISYBAU-xml oder DWA M-150, umgehen?
 
 ## isybau2qgep
+
+**Hinweis: Die folgenden Entwicklungen basieren auf ISYBAU XML-2013!**
+
 Im Nachgang zu dieser Diskussion habe ich diese Anleitung für die Verwendung der [ISYBAU Austauschformate Abwasser (XML)](http://www.arbeitshilfen-abwasser.de/html/A7ISYBAU_ATF_XML.html) in [QGIS](https://qgis.org) sowie in Verbindung mit der QGIS-basierten Abwasserfachschale [QGEP](https://github.com/QGEP/QGEP) erstellt.  
 _Eventuell könnte hieraus auch ein QGIS Plugin entstehen..._
 
