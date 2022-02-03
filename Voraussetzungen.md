@@ -2,7 +2,7 @@
 
 * _Der GMLAS Treiber ist Teil von GDAL seit der Version 2.2 und benötigt die Bibliothek Xerces-C ab Version 3.1._
 
-* :exclamation: **Wenn das Ganze unter Windows mittels OSGeo4W verwendet wird, ist jedoch _GDAL 2.3 (gdal-dev)_ in Verbindung mit _Xerces-C 3.2_ notwendig!**
+* **Wenn das Ganze unter Windows mittels OSGeo4W verwendet wird, ist jedoch _GDAL 2.3 (gdal-dev)_ in Verbindung mit _Xerces-C 3.2_ notwendig!**
   * OSGeo4W ist am [6.12.2017](https://github.com/BRGM/gml_application_schema_toolbox/issues/46#issuecomment-349606534) entsprechend aktualisiert worden.
   * :bulb: Um dieses Update zu nutzen und ISYBAU XML-Dateien fehlerfrei [einzulesen](https://github.com/tschuettenberg/isybau2qgep/wiki/ISYBAU-XML-einlesen) ist **zuvor das Skript `gdal-env-dev.bat` in der OSGeo4W Shell auszuführen**, so dass gdal-dev für die entsprechende Session aktiviert ist!
 ```
@@ -11,6 +11,11 @@ C:>call gdal-dev-env.bat
 C:>ogrinfo --version
 GDAL 2.3.0dev, released 2017/99/99
 ```
+# ISYBAU XML-2013
+
+**Hinweise:**
+1. :exclamation: Die Entwicklungen in diesem Repo erfolgten 2017 ausschließlich basierend auf ISYBAU XML-2013.
+2. :exclamation: Eventuelle Strukturänderungen in ISYBAU XML-2017 könnten zu Fehlern in den Skripten zur Ableitung der Abwassertechnischen Anlagen führen.
 
 # ISYBAU Schema referenzieren
 ISYBAU XML verfügt zwar über Schemas [Download: http://www.arbeitshilfen-abwasser.de/html/Materialien.1.32.html](http://www.arbeitshilfen-abwasser.de/html/Materialien.1.32.html), diese sind jedoch nicht online abrufbar, sondern nur lokal nutzbar.
