@@ -19,7 +19,7 @@ Aus meiner Sicht gibt es dabei zwei Ziele bzw. Aufgabenbereiche:
 
 ### 1. Einfache Anzeige und Nutzung von ISYBAU XML in QGIS
 * Verwendung der [GML Application Schema toolbox](https://github.com/BRGM/gml_application_schema_toolbox)
-* bzw. des **[OGR Treibers GMLAS](http://www.gdal.org/drv_gmlas.html)**
+* bzw. des **[OGR Treibers GMLAS](https://gdal.org/drivers/vector/gmlas.html#vector-gmlas)**
   * [siehe Voraussetzungen!](https://github.com/tschuettenberg/isybau2qgep/wiki/Voraussetzungen)
   * [einlesen und DB Import:](https://github.com/tschuettenberg/isybau2qgep/wiki/ISYBAU-XML-einlesen)
   * Weiterverarbeitung mittels SQL
